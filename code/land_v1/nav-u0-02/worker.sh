@@ -1,0 +1,3 @@
+set -eu
+export JAX_PLATFORMS=cpu XLA_PYTHON_CLIENT_PREALLOCATE=false OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1
+exec "${NAV_PI_PYTHON:-python}" -u nav-u0-02/augment.py

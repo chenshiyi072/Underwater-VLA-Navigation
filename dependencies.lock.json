@@ -1,0 +1,14 @@
+{
+  "u0-openpi": {
+    "url": "https://github.com/VincentGu2000/u0-openpi.git",
+    "commit": "b1d85ef0e9e8e6c749b58aa310477aea0dfa9141"
+  },
+  "u0model": {
+    "url": "https://github.com/VincentGu2000/u0model.git",
+    "commit": "1a9fe66387f00714a148c1ef0487df42013989ee"
+  },
+  "u0env": {
+    "url": "https://github.com/VincentGu2000/u0env.git",
+    "commit": "3f4b8409a9942935df1521fac2d905b65a2d36e2"
+  }
+}

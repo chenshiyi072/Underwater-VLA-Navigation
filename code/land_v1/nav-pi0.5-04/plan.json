@@ -1,0 +1,12 @@
+{
+  "epochs": 10,
+  "source_group": "nav-pi0.5-2",
+  "source_step": 850,
+  "source_pwm_L1": 0.302937388420105,
+  "source_sha256": "d83e94b1a60e4ab02fd6d0f4b2dcec9c7bfc1d4690423314a514460ade5b984d",
+  "warm_start_at": 860,
+  "new_updates": 860,
+  "optimizer_reset": true,
+  "augmentation": true,
+  "validation_interval_origin": 860
+}

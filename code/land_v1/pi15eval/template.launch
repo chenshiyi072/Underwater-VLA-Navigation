@@ -1,0 +1,32 @@
+<launch>
+<param name="/use_sim_time" value="false"/>
+    <arg name="observer_distance" default="2.5"/>
+    <!-- Local display adaptation only. Scene generation, dynamics and task nodes are upstream. -->
+    <arg name="resolution" default="2500 1562"/>
+    <arg name="quality" default="low"/>
+    <arg name="gui_scale" default="2.0"/>
+    <arg name="use_rviz" default="false"/>
+    <env name="STONEFISH_GUI_SCALE" value="$(arg gui_scale)"/>
+    <param name="stonefish_simulator/observer_robot" value="bluerov2"/>
+    <param name="stonefish_simulator/observer_distance" value="$(arg observer_distance)"/>
+    <param name="stonefish_simulator/observer_pitch_deg" value="-15"/>
+    <param name="stonefish_simulator/observer_yaw_deg" value="-135"/>
+
+    <env name="ROSCONSOLE_CONFIG_FILE"
+         value="$(find stonefish_bluerov2)/config/rosconsole_warn.config"/>
+
+    <arg name="data_path" default="episode0" />
+    <arg name="robot_type" default="bluerov2_alpha5_robotiq"/>
+    <arg name="scn_type" default="shallowfixed"/>
+    <arg name="eval_type" default="eval_grasping"/>
+    <arg name="port" default="8000"/>
+    <!-- 启动仿真 -->
+    <include file="$(find stonefish_ros)/launch/simulator.launch">
+        <arg name="simulation_data" value="$(find stonefish_bluerov2)/data/" />
+        <arg name="scenario_description" value="__SCENE_PATH__" />
+        <arg name="simulation_rate" value="100" />
+        <arg name="graphics_resolution" value="$(arg resolution)" />
+        <arg name="graphics_quality" value="$(arg quality)" />
+    </include>
+
+    </launch>

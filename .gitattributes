@@ -1,0 +1,5 @@
+* -text
+*.py text eol=lf
+*.sh text eol=lf
+code/lab text eol=lf
+**/ros_gr00t_bridge.py -text

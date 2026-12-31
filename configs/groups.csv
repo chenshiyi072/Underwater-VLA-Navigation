@@ -1,0 +1,16 @@
+﻿source_id,group
+NAV-01,Pi0.5_originPh_epoch5
+nav-pi0.5-2,Pi0.5_augPh_epoch5
+nav-pi0.5-03,Pi0.5_originPh_epoch10_resume
+nav-pi0.5-04,Pi0.5_augPh_epoch10_resume
+nav-u0-01,U0_originPh_CAP_epoch5
+nav-u0-02,U0_augPh_CAP_epoch5
+nav-u0-03,U0_originPh_CAP_epoch10
+nav-u0-04,U0_augPh_CAP_epoch10
+nav-u0-05,U0_originPh_noCAP_epoch10
+nav-u0-06,U0_nativeAugPh_CAP_epoch10
+author-U0,U0_authorUnderwater_direct
+nav-pi0.5-05,Pi0.5_originPh_epoch15_resume
+nav-pi0.5-06,Pi0.5_augPh_epoch15_resume
+nav-u0-07,U0_nativeAugPh_CAP_epoch15_resume
+nav-u0-08,U0_originPh_CAP_epoch15_resume

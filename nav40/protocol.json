@@ -1,0 +1,231 @@
+{
+  "environment": "Stonefish lake, original meshes, continuous, /use_sim_time=false, simulation_rate=100",
+  "bridge": "ros_gr00t_bridge.py ROSGr00tBridge.run, try_inference and step",
+  "nominal_command_hz": 12,
+  "chunk": 16,
+  "execute": 16,
+  "seed": "42+episode",
+  "clock": "monotonic from instruction after 15 s simulator startup",
+  "limit_m": 1.0,
+  "yaw_limit_rad": 3.14,
+  "stop_on_simulator_failure": true,
+  "base_scenes": "nav40/scenes/1..40",
+  "server": "single window eager BF16, batch 1, independent session per model",
+  "bridge_sha256": "c155a5d3e1f8d0e6bf9b7abf14d76879bf2403d4bdb3c285809bdbb63d618560",
+  "scenes": {
+    "1": {
+      "lake.scn": "14fd6a9d6bffacec4b9cce7987a2ef964795ec29d389e105c65b91494437141e",
+      "init.json": "f57b7337d053aef6cb91e2665ec0a42ec0fb35a07c645b2c3acfbac2c9b453ae",
+      "path.npy": "d0fce337cea322fa352d592e41eca6cf87687c1a82e0a777ab9cb20190304ba8"
+    },
+    "2": {
+      "lake.scn": "209bd2e0768cdb02a771b046e15bd70effc29415e93ef4201dfe0358f46f7e3e",
+      "init.json": "b23cc0454a990bbcd0687ea4069e328b1079cae87e543924d2bec7c76301286b",
+      "path.npy": "ec866aa4a6cfdf3fde029f9da9bd4d1e9468f114ded3ba1badbb54a3da55cbf8"
+    },
+    "3": {
+      "lake.scn": "921e21e5617895f0af2b3ffc13fd050390c94be69ceb32e3e009e21d57dd8d22",
+      "init.json": "cc9092e0d3cf01cfe5cd62221d138545babb7764508c46eb8839d53bafbff2e1",
+      "path.npy": "d97333b351269bd6c0db5aa238513c038338e2f31c73180a23ee3b59006d8544"
+    },
+    "4": {
+      "lake.scn": "c6d29f245433be8003f70b3688e753dec94d9200f435a05fd5e20580da8f8063",
+      "init.json": "35c13b28022abbc019d9e0788d822a4e90ce08475731f5b30d61f0f701e014e8",
+      "path.npy": "977fdfda120eb60d2d6c38ef4f74596b1099ffacbb79e8935b86022d76dcb03b"
+    },
+    "5": {
+      "lake.scn": "b6e0443ed674fa4d9291806939ff31ae2642904c151088e7a5cdf66ca15b7d3c",
+      "init.json": "b12185a6b1b9b4de10fa9f20b980989d61d6c0af6c6487a77575b99c522af901",
+      "path.npy": "ea16d5283b6980b02c93daac2a92bacedaf1daec5199d03a2e7fec1a85889e0a"
+    },
+    "6": {
+      "lake.scn": "baa9414ba02cd4c164e7d8aa2403592fb2eb86748d431fcf7c8d27751f405e12",
+      "init.json": "bf5c7881cdc3582c92b751e6a5d77017f564206c869c0f844a9be91a32ee9230",
+      "path.npy": "ca26c53112b694aca8d5ce2b94a56434a9de0ee8430d069f7e8fa557b9169180"
+    },
+    "7": {
+      "lake.scn": "3a044388d9001965a71d7f628c1e0257640408fe2aec7a774a7012b355f9bc24",
+      "init.json": "678a28c58405f5eeabe5934367db3373589c9dd2351a85975a46c74b463d81a9",
+      "path.npy": "030b7258f7c04567bd58880b3aeddb87e244562b4001a8d1291aeb9f5325605b"
+    },
+    "8": {
+      "lake.scn": "f8d7b50d57cb4fc50231ca9ce6b2f88c34f3c303e4432671895408ce83ec68fd",
+      "init.json": "e987483f0b7caed1709c7afa7f2ea4b59ec62552c0cab4fe731ddf65025967d3",
+      "path.npy": "d87086880e2933b7cd4160bc15ea9dc6eb391b441636c6930a95f2a5559ad9ae"
+    },
+    "9": {
+      "lake.scn": "61a48852779c3a09663f63c168c82475de88e643f5091fa0922ec2dc03b0c1fa",
+      "init.json": "7f41af1f676efa3306167a642bfed26ae1e2acbc43121a6ab977bf1477c0fa13",
+      "path.npy": "cd5151e7e7a47857c05c85ff2917eb25ba6d977d7cd2d032886311ca7d90f65a"
+    },
+    "10": {
+      "lake.scn": "f2d2a763bbca6bd5ff80e020abeb867984470b91dd43e81c6d3d598d2b65b95a",
+      "init.json": "586c7acbf04379b38e7cee51130fc594213e53550c9e237bebe9d185d59a8a4d",
+      "path.npy": "a4c2ddddc71d497781d3832aa2f26c2e1f283de3ddd21291fdac4be144da6942"
+    },
+    "11": {
+      "lake.scn": "a222d1beb4b6b2263f9faa1a21865343da0f82090888a1193650de7c46e2b95c",
+      "init.json": "fe3c82661ea5d1abf8e4ee716113f3e5e6c8e0e209e9317e5228dcd0d0d4258e",
+      "path.npy": "6466398646a78c99face815130ff9f8b682142acca3f5b3d853a7528f1fe2fac"
+    },
+    "12": {
+      "lake.scn": "c99b994c381d855c8064486f136febe907cb6eaa0300e454c52bd8e19aad68d2",
+      "init.json": "187019c33f1d17d81f85c6a4709b32439b3e21c2b40d1ae6596ffa18d2016c05",
+      "path.npy": "5da7457953055c92228e9151c5baeda02650fca0ae7eab4f2e876798f2fba6f5"
+    },
+    "13": {
+      "lake.scn": "1218d2f00308921550d666cc6fe936fd7bf0049b34bc7b519c7602216f685698",
+      "init.json": "a1885da6786fbfc06908c9ccaa260cceb1d7260b332a21637333859c02e00e70",
+      "path.npy": "810eaa7a34a2b5c14cb4f5e5bea1fab1b28ba88cf01b0ceaa68bbdee2eaa5539"
+    },
+    "14": {
+      "lake.scn": "014bf5845d574aa91bd816d214306b588ddda753598ce83811c19d16b665d72b",
+      "init.json": "0e43919ab71b93e5a97e66060ebc911aeda22063c283f4bfd064178f29fb8741",
+      "path.npy": "80fdab7f1b07fdeedf47896ae4d85e07a3cf275d786ec19c75fcf716e57b5cbd"
+    },
+    "15": {
+      "lake.scn": "0e546ab722aafbac326adfb7aea565aa053258a2bb40c8c4f226970111daa21d",
+      "init.json": "d44684c739a4bfca5ccdae8573dbef22b85c31a6bfbbe0fa9eefe9559b96e73b",
+      "path.npy": "459e0e14e619d9d02a7553abe93876a0ea87c0c213cae2259da02e359794f502"
+    },
+    "16": {
+      "lake.scn": "46793628c9945c7038dce1fc2dbe08242a4da26a51ef6fa371bdf54894b101b5",
+      "init.json": "e3782ce0c9b00860bd5d30c6d45aa83b483e2b813ed7f006fbabb254807de4ca",
+      "path.npy": "39bf600000fb6291305f49a2aea5099cce9a16c496ce441a75b9830e4f9429b0"
+    },
+    "17": {
+      "lake.scn": "1194bf953bb668addc5708a787470db11f243ea94c96b2ac8ade58218b8a27e2",
+      "init.json": "5a0641ce9b90a9017ef666b51a2d977de2c1e9cf68728d79b0431636367b1ed4",
+      "path.npy": "108f5e20466669d9de7b30976832fa865523fa57b7a957ccfc08e1140d851e87"
+    },
+    "18": {
+      "lake.scn": "0e3cbb9eccabc3c4e5f753cd84d0ca7614bfbc1932b294ddd3385e72a8821360",
+      "init.json": "820d7fb043aec827e4562bb5131d12e3852a3d40ca7b6e40a0a7f19ef317cf06",
+      "path.npy": "475e3e667a1b0857f41c1112f309e3b639fc0fab6b5b44a0777c674d7825158d"
+    },
+    "19": {
+      "lake.scn": "652db625ea9464b30dacf6fa5cdc1fe99b2cc08ac12582d2f30a4dd34e053ae3",
+      "init.json": "7f4863c3b9bf969f91741b658c9ee44a5f5936b5c319fef8a9720af969103510",
+      "path.npy": "ca00bb10b31476ef0c80edb0b4ba0ebde52598a5f9469671572b52beb316d2a5"
+    },
+    "20": {
+      "lake.scn": "c9696baeb81c8e8d15e638f83060e76c07e022f893e60fe4696292e33d2046d0",
+      "init.json": "417e1c75b6132dfb32f546ba8b21db49ee5daf2a2314854b91545876b5e58885",
+      "path.npy": "c8e54d726e954c4e939c897f8ac16461438211a6816a21666b07e1effca6c13e"
+    },
+    "21": {
+      "lake.scn": "75104d55691420144d056e736279cda111a67c8b34f0bcfdacc99f88e482f865",
+      "init.json": "d7e0fd04b4bd2c45bcac185e2563ffde924e7948576208598afc7ea613db9c8c",
+      "path.npy": "1ebdfb412df9a18bfd269c416d8b3bb5f038eda57e017e69991dd4413f90036d"
+    },
+    "22": {
+      "lake.scn": "afa1525483e4cee806d3ee0dd52624c75cebd27f67d528b89062973b86fea591",
+      "init.json": "63d4e5d368da2e33de442a94678a1e4652d7e0e34f098950cc21f0eae18b328b",
+      "path.npy": "55270fbb02e64560cceb143d29c4860240e11360bbaf2959c27d5374f8d8a686"
+    },
+    "23": {
+      "lake.scn": "6e2f99f7c0eaaf9399ef812e2d305553f7472889225caae5711c6d37ff5f2e5b",
+      "init.json": "dbc8327c3f5e8e78c561f6f48530edbd9ce1876d01a05479cca65e6ac4a5e237",
+      "path.npy": "99e54807c09b370e48da654c0584c4ed486850fc5d195e0392ed64e267e56974"
+    },
+    "24": {
+      "lake.scn": "29fd035e5369c0549b06e601099661852f81b29a3adcca3100f75c8c1c129de7",
+      "init.json": "0875cfe5033e2291cf915f5587a9e3901c70c6ef4e5460d2daf4f54e4c057c61",
+      "path.npy": "441f631572a31546acba97cf097a72d43147f74427d3fd37700e7bdb7b17b237"
+    },
+    "25": {
+      "lake.scn": "01ae2634f7142f986f421b8524927593116d2dfb7419c094ba7f405e22eb3bdc",
+      "init.json": "5257eb82efa4b6a1cf81dc1f990a632518d815fd5de41bc775ab274954a5ae71",
+      "path.npy": "938db433451537d1dc7790040e8350131d262a8f01e70de0c767df3632273007"
+    },
+    "26": {
+      "lake.scn": "2d29762e3f1b671ccc6a002730ca952599e3c9ff30555dd6955ebb661996145d",
+      "init.json": "9b75ae00acf5e8d1882262c624b488e9a900c43d36e45f1b3c3baa770354c639",
+      "path.npy": "7cb3326ef0402f43e0a72b1cdf397026310714a7e96fc89aa2456d3e2ab7bbdb"
+    },
+    "27": {
+      "lake.scn": "7763e5e42bd87bf0dd58f317c5e2ebb1073c6f972bd49c7a19fc6b1e2dd14e8a",
+      "init.json": "140c17ec22ab08057755f4ac7ee0778d2b84629afebd090778a206611a87b125",
+      "path.npy": "108f5e20466669d9de7b30976832fa865523fa57b7a957ccfc08e1140d851e87"
+    },
+    "28": {
+      "lake.scn": "62bb4bd873778d4a0242e1787a325e084ba940c150f1a14a08a6672b3e67d9e9",
+      "init.json": "e18fbecd2d48e7ee61a8b108b86df1c915379a054e53e31a509ca044641dd7cd",
+      "path.npy": "3fbc8eb93f81fcc8f42a79cda0027423664ffd9a1a4caf06b0130ae85fa280a7"
+    },
+    "29": {
+      "lake.scn": "4adc6fd776104943b40cda7da995307ebe81026320702b1425a92048574b5be4",
+      "init.json": "c7e2bd3c60f27e815d7c0c5edd4a8a7fc9e09d7f7f9cb1311af203e0d3dc3bac",
+      "path.npy": "2a719e0bc153799a40383bf5cb95b6a152e6bc46ae22c07823b8f3d46c003e2c"
+    },
+    "30": {
+      "lake.scn": "7fbd980c4b8b2e6ff05964f8a1260cdc7d6b3a5233934f0ab8ccd550002bbe63",
+      "init.json": "5af0b61087800670ef924d0ec3c052868f845414c39e0e739256bae2da86dc75",
+      "path.npy": "0297b881e3894129cc041845cb47752b312d881785d10373f42007da4688d153"
+    },
+    "31": {
+      "lake.scn": "b49b9667401650fd82a3224e5aaea6f638c6a19912c5ea1b94fffb68be420c8f",
+      "init.json": "7212e8ed98a44e48384ff62601cec8764e8e03733e15070ad5404610836d9ced",
+      "path.npy": "030b7258f7c04567bd58880b3aeddb87e244562b4001a8d1291aeb9f5325605b"
+    },
+    "32": {
+      "lake.scn": "9935aed7d4760fe54872472a2a919c2cb9cfcdc3c864cd62fd6cedd423af0a42",
+      "init.json": "825a362b601eb95a9609fd5092ed16607ff853680368452c9844d3c734e755bf",
+      "path.npy": "809ec4611e096b866eb1b2b45c98408cfb61af29014af787f2df00c5777cf800"
+    },
+    "33": {
+      "lake.scn": "e3f49083a12507451a1155fab98a17cecc25630555f556ef938dca20252571f0",
+      "init.json": "16001ecd104de3a39cba78dcf0c30fe198c9febdac80c41eac9237792a1c0d35",
+      "path.npy": "23b487cbb7434027e69123ec49065e8dd8d9c8a1ded537d79af46f9d8aca7ee9"
+    },
+    "34": {
+      "lake.scn": "d2d081b24c4f61554ad2190ed8284b92f6db2c19613dff4c09b6bf5665eda0d4",
+      "init.json": "70a24ca3a0870d565e94b3ec11a10cb3959f7927014817a148b5ba47b81c5a3d",
+      "path.npy": "1185b1505dc81ead828efa81796bac00ec6697ac29f439bf1425a41f72a19d96"
+    },
+    "35": {
+      "lake.scn": "c1a796361c0e809e229c69e5ec3b970a37818c85a1e658ddd6f925977025dc3c",
+      "init.json": "ccc698f47f6d8b919749ed0311f618b60bd6359a570888518a07269909eda6bf",
+      "path.npy": "0f90b8d8b87a76a3a0a2d6702309010aa2af7b34c35e821784d650e1b8087ed2"
+    },
+    "36": {
+      "lake.scn": "58492796a258f9059cf45b0e2fa537a234505ef86e92f134e931f05dc3a35b52",
+      "init.json": "a144d34e0b7f2669e83adcf96e34d7907bd8a71c25814ba67a7dbf0bdac6eec3",
+      "path.npy": "1a5bfed7f8fd6cc9ef95efbdbeea77e44f840c405a4ff93b46e9d6641b4649a6"
+    },
+    "37": {
+      "lake.scn": "86712eef5375d232cfed66b4ea7422e4edad793d79073b9ad531f317c93587b1",
+      "init.json": "2471fa5fe4d5fec8b5618722e5d108fa39dbe46b0448760a3c6e5ba95294a1c8",
+      "path.npy": "2cb9c6a565b9c0ef8a6f30ebdd2e19c0ee63eba8c3e34cbc87b6b3edd62e1168"
+    },
+    "38": {
+      "lake.scn": "6c0b6210863fbdf79bd11745c4eb35d1fcf94e748e04f9597ae9ce81fea0ba37",
+      "init.json": "c23097467045910b21464887ba249dd416280d540942c1d7b34b58f2cf26b10c",
+      "path.npy": "680364ce2bc31cf23123931191addc39c64eeee9de0cd57a52f8ce7cf69b8336"
+    },
+    "39": {
+      "lake.scn": "9e0c32df2bfcf97e50e8dc27148a5d1f6da07c66e963f35fb98c423936a90a2d",
+      "init.json": "4f878f3b2fe67b3502643c4d3af3e5605f79a7016dbd3ebc08df0a70d91576ef",
+      "path.npy": "0297b881e3894129cc041845cb47752b312d881785d10373f42007da4688d153"
+    },
+    "40": {
+      "lake.scn": "27957f4605055e956f3f1e93b194435a3392b6f543135cfb91b522078a83dae8",
+      "init.json": "8da953992b4dee4956e80892dbb67be92ce89463a88a40e43703f15432bcb794",
+      "path.npy": "fd3bea3678df9db1873ec55ed4559b00118111eebe2ce68b2cb6b72359fc8abc"
+    }
+  },
+  "timeout_wall_seconds": 180,
+  "check_every_wall_s": 0.5,
+  "scene_seed_base": 2026122900,
+  "rejected": [
+    [
+      2026122919,
+      "pre-action physical mesh intersection with solar_panel2, see diagnostics/check19.log"
+    ]
+  ],
+  "mapping": "U0env lake; fresh seeds, common scenes, fixed charging station",
+  "generator_sha256": "2f404aa1f7ee5e1d8f4b964da90a2e03525b75d688d17be16c4cd5e7a22e58db",
+  "replacement": {
+    "19": 2026122941
+  }
+}

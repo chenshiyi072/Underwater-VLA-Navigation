@@ -1,0 +1,9 @@
+[submodule "third_party/u0-openpi"]
+	path = third_party/u0-openpi
+	url = https://github.com/VincentGu2000/u0-openpi.git
+[submodule "third_party/u0model"]
+	path = third_party/u0model
+	url = https://github.com/VincentGu2000/u0model.git
+[submodule "third_party/u0env"]
+	path = third_party/u0env
+	url = https://github.com/VincentGu2000/u0env.git

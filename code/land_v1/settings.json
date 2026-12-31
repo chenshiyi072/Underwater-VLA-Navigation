@@ -1,0 +1,36 @@
+{
+  "run_id": "land_v1",
+  "base_path": "models/land",
+  "bootstrap_train_set": "small",
+  "seed": 42,
+  "models": {
+    "u0": {
+      "repo": "https://github.com/NVIDIA/Isaac-GR00T/tree/n1d5",
+      "model": "nvidia/GR00T-N1.5-3B",
+      "revision": "869830fc749c35f34771aa5209f923ac57e4564e",
+      "local": "GR00T-N1.5-3B",
+      "embodiment_id": 31
+    },
+    "oft": {
+      "repo": "https://github.com/moojink/openvla-oft",
+      "model": "moojink/openvla-7b-oft-finetuned-libero-spatial",
+      "revision": "6d0231af0e48c5985f1ff86908f4674b84bc049b",
+      "local": "openvla-7b-oft-finetuned-libero-spatial",
+      "head": "action_head--150000_checkpoint.pt"
+    },
+    "pi": {
+      "repo": "https://github.com/Physical-Intelligence/openpi",
+      "model": "gs://openpi-assets/checkpoints/pi05_base",
+      "local": "pi05_base/params"
+    }
+  },
+  "gpu_target_percent": 90,
+  "experiment": {
+    "steps": 280,
+    "val_interval": 10,
+    "patience": 4,
+    "min_delta": 0.001,
+    "windows": 16,
+    "dim": 13
+  }
+}

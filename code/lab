@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -e
+root="$(cd "$(dirname "$0")/.." && pwd -P)"
+if [[ -n "$NAV_CONDA_SH" ]]; then
+  source "$NAV_CONDA_SH"
+else
+  source "$(conda info --base)/etc/profile.d/conda.sh"
+fi
+export NAV_U0_MODEL="${NAV_U0_MODEL:-$root/third_party/u0model}"
+export NAV_U0_ENV="${NAV_U0_ENV:-$root/third_party/u0env}"
+[[ $NAV_U0_MODEL = /* ]] || NAV_U0_MODEL="$root/$NAV_U0_MODEL"
+[[ $NAV_U0_ENV = /* ]] || NAV_U0_ENV="$root/$NAV_U0_ENV"
+case "$1" in
+ u0) conda activate "${NAV_TRAIN_ENV:-u0}"
+     export PYTHONPATH="$NAV_U0_MODEL${PYTHONPATH:+:$PYTHONPATH}" ;;
+ ros) conda activate "${NAV_ROS_ENV:-ros_env}"
+      source "${NAV_ROS_SETUP:-$NAV_U0_ENV/ros_ws/devel/setup.bash}" ;;
+ *) exit 2 ;;
+esac
+shift
+exec "$@"

@@ -1,0 +1,209 @@
+{
+  "group": "nav-u0-06",
+  "initialization": {
+    "repo": "https://github.com/NVIDIA/Isaac-GR00T/tree/n1d5",
+    "model": "nvidia/GR00T-N1.5-3B",
+    "revision": "869830fc749c35f34771aa5209f923ac57e4564e",
+    "local": "GR00T-N1.5-3B",
+    "embodiment_id": 31
+  },
+  "trainable": 1201508455,
+  "variant": "u0_visual_dit_cap",
+  "epochs": 10,
+  "steps_per_epoch": 172,
+  "seed": 42,
+  "batch": 4,
+  "effective": 64,
+  "patience": null,
+  "augmentation": true,
+  "schedule": "cosine",
+  "selection": "pwm_L1",
+  "validate_every": 50,
+  "noise_seed": 24680,
+  "ema": 0.98,
+  "lr": 5e-05,
+  "optimizer": "AdamW FP32 CPU states",
+  "warmup": 86,
+  "clip": 1.0,
+  "stride": 1,
+  "tail": "repeat last",
+  "validation": [
+    [
+      "1",
+      25
+    ],
+    [
+      "4",
+      21
+    ],
+    [
+      "5",
+      63
+    ],
+    [
+      "6",
+      3
+    ],
+    [
+      "8",
+      54
+    ],
+    [
+      "21",
+      34
+    ],
+    [
+      "23",
+      71
+    ],
+    [
+      "25",
+      24
+    ],
+    [
+      "38",
+      26
+    ],
+    [
+      "48",
+      116
+    ],
+    [
+      "53",
+      64
+    ],
+    [
+      "59",
+      8
+    ],
+    [
+      "60",
+      9
+    ],
+    [
+      "64",
+      20
+    ],
+    [
+      "65",
+      48
+    ],
+    [
+      "66",
+      43
+    ],
+    [
+      "70",
+      21
+    ],
+    [
+      "72",
+      30
+    ],
+    [
+      "76",
+      79
+    ],
+    [
+      "86",
+      105
+    ]
+  ],
+  "statistics": {
+    "q01": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "q99": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "min": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "max": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "total_steps": 1720,
+  "warmup_ratio": 0.05,
+  "base_parameters": 2724163520,
+  "language_frozen": 1225315328,
+  "cap_parameters": 8165511,
+  "target_weight": 1.0,
+  "target_statistics": {
+    "min": [
+      -0.34898778796195984,
+      -1.9312124252319336,
+      -1.330336570739746,
+      -0.1642940789461136,
+      -0.17934173345565796,
+      -1.5821434259414673
+    ],
+    "max": [
+      10.776130676269531,
+      1.9240621328353882,
+      0.9251866936683655,
+      0.16642138361930847,
+      0.1958465874195099,
+      1.254830241203308
+    ]
+  },
+  "id31_only": true,
+  "denoising": 4,
+  "action_horizon": 16,
+  "action_dim": 13,
+  "weight_decay": 0.01,
+  "augmentation_source": "U0botDataConfig native video 320x240",
+  "tune_llm": false,
+  "tune_visual": true,
+  "tune_projector": true,
+  "tune_diffusion_model": true,
+  "split_sha256": "dc82bbb1a60c6552aafda45bd6babab2a48f7948a41abf4b668c4a50963907a5"
+}
