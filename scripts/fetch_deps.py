@@ -16,4 +16,6 @@ for name, dep in json.loads((root / 'dependencies.lock.json').read_bytes()).item
         dest.mkdir(parents=True, exist_ok=True)
         subprocess.run(['git', 'clone', '--no-checkout', dep['url'], dest], check=True)
         subprocess.run(['git', '-C', dest, 'checkout', '--detach', dep['commit']], check=True)
+    # Run on retries too, including ZIP installations made by earlier versions.
+    subprocess.run(['git', '-C', dest, 'submodule', 'update', '--init', '--recursive'], check=True)
     print(name, dep['commit'])

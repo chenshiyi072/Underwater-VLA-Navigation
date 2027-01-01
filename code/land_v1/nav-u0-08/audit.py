@@ -66,8 +66,8 @@ def audit():
     baseline=read(ref/'config.json')
     assert dict(baseline,group='nav-pi0.5-2',augmentation=True)==pi
     prior_aug=(root/'nav-pi0.5-2/augment.py').read_text()
-    assert (out/'augment.py').read_text().split('base=')[0]==prior_aug.split('base=')[0]
-    assert (out/'augment.py').read_text().split('x=get(base[0])')[1]==prior_aug.split('x=get(base[0])')[1]
+    assert (root/'nav-u0-03/augment.py').read_text().split('base=')[0]==prior_aug.split('base=')[0]
+    assert (root/'nav-u0-03/augment.py').read_text().split('x=get(base[0])')[1]==prior_aug.split('x=get(base[0])')[1]
     windows=[[str(i),j] for i in doc['train'] for j in range(len(states[str(i)]))]
     prior=[json.loads(r)['windows'] for r in (ref/'train.jsonl').read_text().splitlines()]
     assert len(prior)==860 and len(windows)==10965
@@ -92,7 +92,12 @@ def audit():
     return config
 if __name__=='__main__':
     cfg=audit()
-    (out/'plan.json').write_text(json.dumps(cfg,indent=2))
+    # audit() reconstructs the ten-epoch parent configuration, not the resume plan.
+    plan = read(out/'plan.json')
+    if plan['source_group'] != 'nav-u0-03' or plan['epochs'] != 15:
+        raise ValueError('Unexpected resume plan')
+    if cfg != dict(read(root/plan['source_group']/'config.json'), group=out.name):
+        raise ValueError('Parent configuration mismatch')
     print({k:cfg[k] for k in ('trainable','base_parameters','language_frozen','cap_parameters','epochs','effective','lr','ema')})
     print('Checked headers, states, actions, targets, image cache shapes, split and 1720 sampling batches. No model execution.')
 

@@ -88,7 +88,12 @@ def audit():
     return config
 if __name__=='__main__':
     cfg=audit()
-    (out/'plan.json').write_text(json.dumps(cfg,indent=2))
+    # audit() reconstructs the ten-epoch parent configuration, not the resume plan.
+    plan = read(out/'plan.json')
+    if plan['source_group'] != 'nav-u0-06' or plan['epochs'] != 15:
+        raise ValueError('Unexpected resume plan')
+    if cfg != dict(read(root/plan['source_group']/'config.json'), group=out.name):
+        raise ValueError('Parent configuration mismatch')
     print({k:cfg[k] for k in ('trainable','base_parameters','language_frozen','cap_parameters','epochs','effective','lr','ema')})
     print('Checked headers, states, actions, targets, image cache shapes, split and 1720 sampling batches. No model execution.')
 

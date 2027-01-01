@@ -1,7 +1,8 @@
-import shutil
 """Recalculate the navigation results from the supplied experiment archive."""
 from pathlib import Path
-import sys, tempfile, zipfile, csv, os, subprocess, math, io
+import shutil, sys, tempfile, zipfile, csv, os, subprocess, math, io
+if sys.version_info < (3, 11):
+    sys.exit("Historical replay requires Python 3.11+ (see requirements.txt).")
 import numpy, matplotlib, PIL
 
 def rows(stream):

@@ -47,6 +47,6 @@ if __name__=='__main__':
     assert np.array_equal(*twin) and torch.equal(rng,torch.get_rng_state())
     for name,y in zip(['input','train','eval'],[x,a[0],b]):
         Image.fromarray(np.hstack(y)).save(out/(name+'.png'))
-    files=[Path(inspect.getfile(c)) for c in [U0botDataConfig,type(pipeline(True)[0])]]+[Path(__file__),out/'cache.py']
+    files=[Path(inspect.getfile(c)) for c in [U0botDataConfig,type(pipeline(True)[0])]]+[Path(__file__),out.parent/'nav-u0-06/cache.py']
     doc=dict(sha256={str(f):hashlib.sha256(f.read_bytes()).hexdigest() for f in files},first_step_sha256=hashlib.sha256(a).hexdigest(),seed='42000000+64*step+slot',train=[str(t.train_transform) for t in pipeline(True)],eval=[str(t.eval_transform) for t in pipeline(False)])
     (out/'augmentation.json').write_text(json.dumps(doc,indent=2))

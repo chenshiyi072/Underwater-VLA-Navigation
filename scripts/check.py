@@ -42,4 +42,19 @@ if ids != expected:
 for group in ids - {'author-U0'}:
     if not (lab / group / 'run.sh').is_file():
         raise FileNotFoundError(group)
-print('OK | split 80/20/30 | 40 scenes | 4 bridges | 15 groups')
+# A ten-epoch audit export cannot substitute for a continuation plan.
+parents = {
+    'nav-pi0.5-03': ('NAV-01', 10),
+    'nav-pi0.5-04': ('nav-pi0.5-2', 10),
+    'nav-pi0.5-05': ('nav-pi0.5-03', 15),
+    'nav-pi0.5-06': ('nav-pi0.5-04', 15),
+    'nav-u0-07': ('nav-u0-06', 15),
+    'nav-u0-08': ('nav-u0-03', 15),
+}
+for group, (parent, epochs) in parents.items():
+    plan = read(lab / group / 'plan.json')
+    if plan.get('source_group') != parent or plan.get('epochs') != epochs:
+        raise ValueError(f'Unexpected resume plan: {group}')
+    if plan['source_step'] <= 0 or len(bytes.fromhex(plan['source_sha256'])) != 32:
+        raise ValueError(f'Invalid source checkpoint: {group}')
+print('OK | split 80/20/30 | 40 scenes | 4 bridges | 15 groups | 6 resume plans')
